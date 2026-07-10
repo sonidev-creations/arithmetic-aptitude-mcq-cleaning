@@ -1,6 +1,6 @@
 # Arithmetic Aptitude MCQ Dataset — Cleaning Pipeline
 
-A Python-based cleaning pipeline that transforms a raw, web-scraped Arithmetic Aptitude MCQ dataset (35 topics, 504 questions) into a structured, QA-flagged, exam-ready format — built during my AI/ML internship.
+A Python-based cleaning pipeline that transforms a raw, web-scraped Arithmetic Aptitude MCQ dataset (35 topics, 504 questions) into a structured, QA-flagged, exam-ready format.
 
 ---
 
@@ -32,7 +32,6 @@ Scraped data is inherently messy — inconsistent spacing, broken/garbled math n
 | openpyxl | Excel file I/O engine |
 | re (regex) | Text cleaning, character filtering, boilerplate removal |
 | Microsoft Excel | Manual QA review and correction |
-| Claude (Anthropic) | Debugging assistance, script co-development, manual QA support |
 
 ---
 
