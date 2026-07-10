@@ -183,7 +183,7 @@ This generates `cleaned_output_arithmetic.xlsx` with all 35 sheets cleaned in a 
 
 # 📸 Sample Output
 
-The following image shows a preview of the cleaned Arithmetic Aptitude dataset generated after executing the cleaning pipeline.
+Preview of the final cleaned and manually verified dataset.
 
 <p align="center">
    <img src="output/sample.png" alt="Sample Output" width="900">
